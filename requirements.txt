@@ -1,0 +1,6 @@
+# Python 3.9+ (testato su 3.9). MediaPipe 0.10.x usa la Tasks API.
+mediapipe>=0.10.20
+opencv-python>=4.8.0
+numpy<2.0          # mediapipe 0.10.35 non è compatibile con numpy 2.x
+scipy>=1.10.0      # find_peaks (phase detection), percentili
+matplotlib>=3.6.0  # report PDF (core/report_pdf.py)

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# large model file — downloaded by the user (see README)
+models/*.task
+
+# media and generated artifacts (kept out of a public repo, incl. personal video frames)
+*.mp4
+*.pdf
+data/*
+!data/.gitkeep
+calib.json
